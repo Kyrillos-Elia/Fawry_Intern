@@ -1,0 +1,11 @@
+com\mycompany\fawryintern\Observation.class
+com\mycompany\fawryintern\Violation.class
+com\mycompany\fawryintern\TruckSpeedRule.class
+com\mycompany\fawryintern\PrivateCarSpeedRule.class
+com\mycompany\fawryintern\SeatbeltStatus.class
+com\mycompany\fawryintern\Radar.class
+com\mycompany\fawryintern\SeatbeltRule.class
+com\mycompany\fawryintern\Fine.class
+com\mycompany\fawryintern\Main.class
+com\mycompany\fawryintern\Rule.class
+com\mycompany\fawryintern\CarType.class
